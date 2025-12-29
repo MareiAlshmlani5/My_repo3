@@ -1,0 +1,6 @@
+{
+  "target": "is_high_value",
+  "data_path": "data\\processed\\features.csv",
+  "holdout_size": 0.2,
+  "seed": 42
+}
